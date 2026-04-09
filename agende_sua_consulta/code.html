@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact &amp; Booking | The Clinical Atelier</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#76d6d5",
+                    "outline-variant": "#c2c7ce",
+                    "error": "#ba1a1a",
+                    "surface": "#f7f9fb",
+                    "on-secondary-fixed-variant": "#004f4f",
+                    "primary-container": "#003b5c",
+                    "outline": "#72787e",
+                    "on-tertiary-container": "#93a2b7",
+                    "surface-dim": "#d8dadc",
+                    "on-tertiary-fixed-variant": "#39485a",
+                    "inverse-primary": "#a0cbf3",
+                    "surface-bright": "#f7f9fb",
+                    "surface-variant": "#e0e3e5",
+                    "primary-fixed-dim": "#a0cbf3",
+                    "tertiary-fixed-dim": "#b9c8de",
+                    "on-surface-variant": "#42474e",
+                    "secondary": "#006a6a",
+                    "inverse-on-surface": "#eff1f3",
+                    "surface-container-low": "#f2f4f6",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed": "#002020",
+                    "on-tertiary-fixed": "#0d1c2d",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#90efef",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-secondary": "#ffffff",
+                    "inverse-surface": "#2d3133",
+                    "on-secondary-container": "#006e6e",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#7aa5cc",
+                    "on-background": "#191c1e",
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-container": "#2a394a",
+                    "surface-container-high": "#e6e8ea",
+                    "error-container": "#ffdad6",
+                    "primary": "#00253b",
+                    "surface-tint": "#366285",
+                    "on-surface": "#191c1e",
+                    "secondary-fixed": "#93f2f2",
+                    "background": "#f7f9fb",
+                    "surface-container": "#eceef0",
+                    "on-primary-fixed": "#001d31",
+                    "tertiary": "#142334",
+                    "primary-fixed": "#cce5ff",
+                    "on-primary-fixed-variant": "#1a4a6c",
+                    "tertiary-fixed": "#d4e4fa"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            background: rgba(247, 249, 251, 0.8);
+            backdrop-filter: blur(24px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_10px_40px_-10px_rgba(0,37,59,0.08)]">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="text-xl font-bold tracking-tighter text-slate-900 dark:text-slate-50 font-headline">The Clinical Atelier</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-colors font-manrope tracking-tight font-semibold" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-colors font-manrope tracking-tight font-semibold" href="#">About</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-colors font-manrope tracking-tight font-semibold" href="#">Treatments</a>
+<a class="text-teal-600 dark:text-teal-400 border-b-2 border-teal-600 dark:border-teal-400 pb-1 font-manrope tracking-tight font-semibold" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-xl font-headline font-semibold scale-95 active:scale-100 transition-transform hover:opacity-80">
+                Book Appointment
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-24">
+<div class="max-w-7xl mx-auto px-6">
+<!-- Hero Header -->
+<div class="mb-16">
+<h1 class="text-5xl md:text-6xl font-headline font-extrabold text-primary tracking-tighter leading-tight mb-4">
+                    Begin Your <span class="text-secondary">Transformation</span>
+</h1>
+<p class="text-on-surface-variant max-w-2xl text-lg">
+                    Experience architectural dentistry in a sanctuary of precision. Our concierge team is ready to coordinate your clinical journey.
+                </p>
+</div>
+<!-- Split Screen Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Left Column: Contact Info & Map -->
+<div class="lg:col-span-5 space-y-8">
+<div class="bg-surface-container rounded-xl p-8 space-y-10">
+<!-- Phone -->
+<div class="flex gap-6 group">
+<div class="w-12 h-12 bg-surface-container-lowest rounded-xl flex items-center justify-center text-secondary shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">call</span>
+</div>
+<div>
+<p class="text-sm font-semibold uppercase tracking-widest text-on-surface-variant mb-1">Call Us</p>
+<p class="text-xl font-headline font-bold text-primary">+1 (555) 012-3456</p>
+</div>
+</div>
+<!-- WhatsApp -->
+<div class="flex gap-6 group">
+<div class="w-12 h-12 bg-secondary-container rounded-xl flex items-center justify-center text-on-secondary-container shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">chat</span>
+</div>
+<div>
+<p class="text-sm font-semibold uppercase tracking-widest text-on-surface-variant mb-1">WhatsApp Concierge</p>
+<p class="text-xl font-headline font-bold text-primary">+1 (555) 987-6543</p>
+</div>
+</div>
+<!-- Email -->
+<div class="flex gap-6 group">
+<div class="w-12 h-12 bg-surface-container-lowest rounded-xl flex items-center justify-center text-secondary shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<p class="text-sm font-semibold uppercase tracking-widest text-on-surface-variant mb-1">Direct Email</p>
+<p class="text-xl font-headline font-bold text-primary">atelier@clinical.com</p>
+</div>
+</div>
+<!-- Address -->
+<div class="flex gap-6 group">
+<div class="w-12 h-12 bg-surface-container-lowest rounded-xl flex items-center justify-center text-secondary shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="text-sm font-semibold uppercase tracking-widest text-on-surface-variant mb-1">Studio Location</p>
+<p class="text-xl font-headline font-bold text-primary">742 Architectural Plaza<br/>London, W1S 2EQ</p>
+</div>
+</div>
+</div>
+<!-- Interactive Map Component -->
+<div class="relative h-64 w-full rounded-xl overflow-hidden bg-surface-container-highest shadow-sm">
+<img class="w-full h-full object-cover grayscale opacity-80" data-alt="stylized architectural map of London city streets in muted slate and teal tones showing local landmarks and transit lines" data-location="London" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUVBBFu8D1t3grpBsrXK17R6AB5WE3WYyzbracU4Hkxc0cIoeq_Fu6_UYiKrkq48I3foDT60UJlKyIZdBEkSADdv0LIzzVyniG2mlT1mn0QWweTW9dUkxo0iJz0B8RMMIdaUTDcOymKSauk25E2fP6NpSBLX6Ae_lxAdQ1Q-I5prVxB6-odVs7ho6h_EcUFNxs0ssM3jG1j8jcbRuJTGWupQ9-0OUrR4MbgD5IHsi3Gjxj0QwMkJvP4i2z2aD_Qe1b6-DsQEf_cThl"/>
+<div class="absolute inset-0 bg-primary/10 flex items-center justify-center">
+<div class="bg-primary text-on-primary px-4 py-2 rounded-full flex items-center gap-2 font-headline font-bold text-sm shadow-xl">
+<span class="material-symbols-outlined text-sm">explore</span>
+                                View Detailed Directions
+                            </div>
+</div>
+</div>
+</div>
+<!-- Right Column: Booking Form -->
+<div class="lg:col-span-7">
+<div class="bg-surface-container-lowest rounded-xl p-8 md:p-12 shadow-[0_10px_40px_-10px_rgba(0,37,59,0.08)]">
+<h2 class="text-3xl font-headline font-bold text-primary mb-8 tracking-tight">Request an Appointment</h2>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Full Name</label>
+<input class="w-full bg-surface-container-highest border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary transition-all" placeholder="Julian Vane" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Email Address</label>
+<input class="w-full bg-surface-container-highest border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary transition-all" placeholder="julian@luxury.com" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Phone Number</label>
+<input class="w-full bg-surface-container-highest border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary transition-all" placeholder="+1 (000) 000-0000" type="tel"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Preferred Service</label>
+<select class="w-full bg-surface-container-highest border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary transition-all appearance-none">
+<option>Select Treatment</option>
+<option>Architectural Veneers</option>
+<option>Full Mouth Rehabilitation</option>
+<option>Minimalist Orthodontics</option>
+<option>Routine Preservation</option>
+</select>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Your Vision or Concerns</label>
+<textarea class="w-full bg-surface-container-highest border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary transition-all resize-none" placeholder="Briefly describe your clinical goals..." rows="4"></textarea>
+</div>
+<div class="flex items-center gap-3 py-2">
+<input class="w-5 h-5 rounded-md border-none bg-surface-container-highest text-secondary focus:ring-secondary" type="checkbox"/>
+<span class="text-sm text-on-surface-variant">I agree to the privacy policy and clinical data processing terms.</span>
+</div>
+<button class="w-full bg-primary text-on-primary py-5 rounded-xl font-headline font-bold text-lg hover:opacity-90 transition-opacity flex items-center justify-center gap-3" type="submit">
+                                Send Clinical Request
+                                <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</form>
+</div>
+</div>
+</div>
+<!-- FAQ Section -->
+<section class="mt-32">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-headline font-extrabold text-primary tracking-tighter mb-4">Patient Intelligence</h2>
+<div class="w-24 h-1 bg-secondary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- FAQ 1 -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant/10">
+<h3 class="text-xl font-headline font-bold text-primary mb-3">How long is the initial diagnostic session?</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                            Our comprehensive "Architecture Session" typically requires 90 minutes. This includes 3D mapping, ultra-high-definition photography, and a deep-dive consultation regarding your aesthetic goals.
+                        </p>
+</div>
+<!-- FAQ 2 -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant/10">
+<h3 class="text-xl font-headline font-bold text-primary mb-3">Do you provide financing for complex cases?</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                            Yes. We collaborate with exclusive medical financing partners to offer bespoke payment structures that align with the timeline of your transformative dental journey.
+                        </p>
+</div>
+<!-- FAQ 3 -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant/10">
+<h3 class="text-xl font-headline font-bold text-primary mb-3">Is the Atelier accessible for international patients?</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                            Absolutely. We provide a dedicated Global Concierge service that assists with local high-end accommodation and expedited treatment blocks for patients traveling from abroad.
+                        </p>
+</div>
+<!-- FAQ 4 -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant/10">
+<h3 class="text-xl font-headline font-bold text-primary mb-3">What is your policy on emergency architectural repair?</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                            Existing patients have access to a 24/7 priority line. Emergency interventions are typically scheduled within 4 hours of contact to ensure clinical continuity.
+                        </p>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-100 dark:bg-slate-950 w-full pt-16 pb-8">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-1">
+<div class="text-lg font-bold text-slate-900 dark:text-slate-50 mb-6">The Clinical Atelier</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                    Defining the intersection of clinical excellence and architectural aesthetic.
+                </p>
+</div>
+<div>
+<h4 class="text-slate-900 dark:text-slate-50 font-bold mb-6">Menu</h4>
+<div class="flex flex-col space-y-4">
+<a class="text-slate-500 dark:text-slate-400 hover:text-teal-500 dark:hover:text-teal-300 transition-colors text-sm" href="#">Home</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-teal-500 dark:hover:text-teal-300 transition-colors text-sm" href="#">Treatments</a>
+<a class="text-teal-600 dark:text-teal-400 font-medium text-sm" href="#">Contact</a>
+</div>
+</div>
+<div>
+<h4 class="text-slate-900 dark:text-slate-50 font-bold mb-6">Legal</h4>
+<div class="flex flex-col space-y-4">
+<a class="text-slate-500 dark:text-slate-400 hover:text-teal-500 dark:hover:text-teal-300 transition-colors text-sm" href="#">Privacy Policy</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-teal-500 dark:hover:text-teal-300 transition-colors text-sm" href="#">Terms of Service</a>
+</div>
+</div>
+<div>
+<h4 class="text-slate-900 dark:text-slate-50 font-bold mb-6">Connect</h4>
+<div class="flex space-x-4">
+<div class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-primary text-xl">share</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-primary text-xl">camera</span>
+</div>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-slate-200 dark:border-slate-800">
+<p class="text-slate-500 dark:text-slate-400 text-sm antialiased font-inter">
+                © 2024 The Clinical Atelier. Architectural Dentistry.
+            </p>
+</div>
+</footer>
+</body></html>

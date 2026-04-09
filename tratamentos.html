@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html class="light" lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Tratamentos e Especialidades | The Clinical Atelier</title>
+  <meta name="description" content="Conheça nossos tratamentos odontológicos especializados: implantes, harmonização facial, ortodontia digital, lentes de contato dental, endodontia e reabilitação oral."/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "secondary-fixed-dim": "#76d6d5",
+            "outline-variant": "#c2c7ce",
+            "error": "#ba1a1a",
+            "surface": "#f7f9fb",
+            "on-secondary-fixed-variant": "#004f4f",
+            "primary-container": "#003b5c",
+            "outline": "#72787e",
+            "on-tertiary-container": "#93a2b7",
+            "surface-dim": "#d8dadc",
+            "on-tertiary-fixed-variant": "#39485a",
+            "inverse-primary": "#a0cbf3",
+            "surface-bright": "#f7f9fb",
+            "surface-variant": "#e0e3e5",
+            "primary-fixed-dim": "#a0cbf3",
+            "tertiary-fixed-dim": "#b9c8de",
+            "on-surface-variant": "#42474e",
+            "secondary": "#006a6a",
+            "inverse-on-surface": "#eff1f3",
+            "surface-container-low": "#f2f4f6",
+            "on-primary": "#ffffff",
+            "on-secondary-fixed": "#002020",
+            "on-tertiary-fixed": "#0d1c2d",
+            "surface-container-lowest": "#ffffff",
+            "secondary-container": "#90efef",
+            "surface-container-highest": "#e0e3e5",
+            "on-secondary": "#ffffff",
+            "inverse-surface": "#2d3133",
+            "on-secondary-container": "#006e6e",
+            "on-error-container": "#93000a",
+            "on-primary-container": "#7aa5cc",
+            "on-background": "#191c1e",
+            "on-error": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "tertiary-container": "#2a394a",
+            "surface-container-high": "#e6e8ea",
+            "error-container": "#ffdad6",
+            "primary": "#00253b",
+            "surface-tint": "#366285",
+            "on-surface": "#191c1e",
+            "secondary-fixed": "#93f2f2",
+            "background": "#f7f9fb",
+            "surface-container": "#eceef0",
+            "on-primary-fixed": "#001d31",
+            "tertiary": "#142334",
+            "primary-fixed": "#cce5ff",
+            "on-primary-fixed-variant": "#1a4a6c",
+            "tertiary-fixed": "#d4e4fa"
+          },
+          borderRadius: {
+            DEFAULT: "0.125rem",
+            lg: "0.25rem",
+            xl: "0.5rem",
+            full: "0.75rem"
+          },
+          fontFamily: {
+            headline: ["Manrope"],
+            body: ["Inter"],
+            label: ["Inter"]
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .glass-nav {
+      background: rgba(247, 249, 251, 0.85);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+    }
+    .mobile-menu { display: none; }
+    .mobile-menu.open { display: flex; }
+  </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+
+  <!-- TopNavBar -->
+  <nav class="fixed top-0 w-full z-50 glass-nav shadow-[0_10px_40px_-10px_rgba(0,37,59,0.08)]">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="index.html" class="text-xl font-bold tracking-tighter text-slate-900 font-headline">The Clinical Atelier</a>
+      <div class="hidden md:flex items-center space-x-8 font-headline tracking-tight font-semibold">
+        <a class="text-slate-600 hover:text-slate-900 transition-colors" href="index.html">Home</a>
+        <a class="text-slate-600 hover:text-slate-900 transition-colors" href="sobre.html">Sobre</a>
+        <a class="text-secondary border-b-2 border-secondary pb-1" href="tratamentos.html">Tratamentos</a>
+        <a class="text-slate-600 hover:text-slate-900 transition-colors" href="agendar.html">Contato</a>
+      </div>
+      <a href="agendar.html" class="hidden md:inline-flex bg-primary text-on-primary px-6 py-2.5 rounded-xl font-semibold hover:opacity-80 transition-all active:scale-95">
+        Agendar Consulta
+      </a>
+      <button id="mobile-toggle" class="md:hidden text-primary p-2" aria-label="Menu">
+        <span class="material-symbols-outlined text-3xl">menu</span>
+      </button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu md:hidden flex-col px-6 pb-6 pt-2 bg-surface/95 backdrop-blur-xl space-y-4 border-t border-outline-variant/20">
+      <a class="font-headline font-semibold text-slate-600 block" href="index.html">Home</a>
+      <a class="font-headline font-semibold text-slate-600 block" href="sobre.html">Sobre</a>
+      <a class="font-headline font-semibold text-secondary block" href="tratamentos.html">Tratamentos</a>
+      <a class="font-headline font-semibold text-slate-600 block" href="agendar.html">Contato</a>
+      <a href="agendar.html" class="inline-flex bg-primary text-on-primary px-6 py-2.5 rounded-xl font-headline font-semibold">Agendar Consulta</a>
+    </div>
+  </nav>
+
+  <main class="pt-32 pb-24">
+
+    <!-- Hero Header -->
+    <header class="max-w-7xl mx-auto px-6 mb-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
+        <div class="lg:col-span-7">
+          <span class="text-secondary font-semibold tracking-widest uppercase text-sm mb-4 block">Excelência em Cuidado</span>
+          <h1 class="text-5xl lg:text-7xl font-headline font-extrabold text-primary tracking-tighter leading-tight mb-6">
+            Maestria<br/> Dental Arquitetônica.
+          </h1>
+          <p class="text-lg text-on-surface-variant max-w-xl leading-relaxed">
+            Combinamos rigor clínico com precisão artística para redefinir seu sorriso. Conheça nossos tratamentos especializados desenvolvidos para longevidade, estética e saúde ideal.
+          </p>
+        </div>
+        <div class="lg:col-span-5 hidden lg:block">
+          <div class="bg-surface-container-highest h-px w-full mb-8"></div>
+          <div class="flex justify-between text-sm font-medium text-on-surface-variant">
+            <span>ESTÉTICA</span>
+            <span>REABILITAÇÃO</span>
+            <span>CIRURGIA</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Treatment Grid -->
+    <section class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Card 1: Implantodontia -->
+        <div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_10px_40px_-10px_rgba(0,37,59,0.08)] flex flex-col h-full border border-outline-variant/10 transition-all hover:translate-y-[-4px]">
+          <div class="relative h-64 overflow-hidden">
+            <img
+              alt="Implantodontia"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBgXel8Y1CM8Owjampw8FgSLNkZDMQmRmliFTosXyFOc6HTTnZInht-xZSPNL_mct0cgTK7hwFKn-no9MXQo6C4RhDqkmpjQZdMfksd7I51hfPOQzv-zl9XAL33-3rKMt8FbSPhOK0ww9aRDHhPjpQIt5HqSs1gEBELqYG8wEms_KjQGQdwBh90hLk4oIw_BEg42e-dzi_DBMMli18Ftz_ctP_mL7hd4eGA1mLhhlRjdzi63tajPTNuXEgoYeNugR6kPsMICiCfLtV"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+          </div>
+          <div class="p-8 flex flex-col flex-grow">
+            <div class="flex items-center justify-between mb-4">
+              <h3 class="text-2xl font-headline font-bold text-primary">Implantodontia</h3>
+              <span class="material-symbols-outlined text-secondary text-3xl">precision_manufacturing</span>
+            </div>
+            <p class="text-on-surface-variant mb-8 leading-relaxed flex-grow">
+              Restauração dental avançada com implantes de titânio de precisão para restaurar função e estética natural com integridade estrutural.
+            </p>
+            <a href="agendar.html" class="flex items-center text-primary font-bold hover:gap-3 transition-all gap-1">
+              Saiba Mais
+              <span class="material-symbols-outlined ml-2 text-sm">arrow_forward_ios</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2: Harmonização Facial -->
+        <div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_10px_40px_-10px_rgba(0,37,59,0.08)] flex flex-col h-full border border-outline-variant/10 transition-all hover:translate-y-[-4px]">
+          <div class="relative h-64 overflow-hidden">
+            <img
+              alt="Harmonização Facial"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuASH3St2ixymLFhL1kxhflqSpWg9YcraKMsOh9jLTXsPkaCNwMBjSV4MucYUWwR7MDgdMgGtNv1Zwco_DMpwVet6B4k2BD3yKDv9J4Fylfgscy52PY5zXSJuJ0q1eBeLaQ4E7eXmqzudUXpMzfYFC31w8kO3EsoZy4Gw0Mo7cEAGkiHPbP-0hATS05XBx8bO1Lhi-X2NmzjyQ_GSvuElz9f_tIb5ke8K_ScPE9E-LxI0w83X3Uz-i8OvdP8Eyk2c4oIoksq3tVY-L8X"
+            />
+          </div>
+          <div class="p-8 flex flex-col flex-grow">
+            <div class="flex items-center justify-between mb-4">
+              <h3 class="text-2xl font-headline font-bold text-primary">Harmonização Facial</h3>
+              <span class="material-symbols-outlined text-secondary text-3xl">face_5</span>
+            </div>
+            <p class="text-on-surface-variant mb-8 leading-relaxed flex-grow">
+              Uma abordagem holística à estética facial, equilibrando proporções através de técnicas não-cirúrgicas que complementam sua arquitetura dental única.
+            </p>
+            <a href="agendar.html" class="flex items-center text-primary font-bold hover:gap-3 transition-all gap-1">
+              Saiba Mais
+              <span class="material-symbols-outlined ml-2 text-sm">arrow_forward_ios</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3: Ortodontia Digital -->
+        <div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_10px_40px_-10px_rgba(0,37,59,0.08)] flex flex-col h-full border border-outline-variant/10 transition-all hover:translate-y-[-4px]">
+          <div class="relative h-64 overflow-hidden">
+            <img
+              alt="Ortodontia Digital"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb3nfnQvw5mhB5mRHUfwKj5auoSX-lHmj3NVNceFVCswXN_4PEQS0XFpoxsUDMtCMmjJungs6eVnUp4aMJdLNkGt5kmXZKl5yLooKkkzZZg3WuKI2puZrkYUmN9TuGzxrUPCwnZ1QGn6OT5oGEpZJcJYJfm5D0ZZ3X9wVzp78myh3OLwjut4SSeKZ6xLlSiLVVSKMnXswzE_1y8gchXIo-NoZpBfD3Iz5-l7VcthP_H0-sLZDy7xp3vi-rnKkShWeIiup1DHzFejBB"
+            />
+          </div>
+          <div class="p-8 flex flex-col flex-grow">
+            <div class="flex items-center justify-between mb-4">
+              <h3 class="text-2xl font-headline font-bold text-primary">Ortodontia Digital</h3>
+              <span class="material-symbols-outlined text-secondary text-3xl">3d_rotation</span>
+            </div>
+            <p class="text-on-surface-variant mb-8 leading-relaxed flex-grow">
+              Alinhamento de nova geração com escaneamento 3D e alinhadores invisíveis para uma jornada discreta, confortável e previsível a um sorriso perfeito.
+            </p>
+            <a href="agendar.html" class="flex items-center text-primary font-bold hover:gap-3 transition-all gap-1">
+              Saiba Mais
+              <span class="material-symbols-outlined ml-2 text-sm">arrow_forward_ios</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 4: Lentes de Contato -->
+        <div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_10px_40px_-10px_rgba(0,37,59,0.08)] flex flex-col h-full border border-outline-variant/10 transition-all hover:translate-y-[-4px]">
+          <div class="relative h-64 overflow-hidden">
+            <img
+              alt="Lentes de Contato Dental"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhSIPOj_dB81cO2QZlfZCZp_q_bVDv6daBFSgG34X1MHYbxmK3q2N7xutagyIzQJUSBpW2iMjltmN0TU8lsNFJvrEXoZ0fE3HecQh0-zYDssgEM471QsW_TKuThOAyYWbQ9NZZYbp20x0e2RqowetJqfrd2fd2b6NK6bFjBPgE0zq-xhWW3lBWU-NGSJrr_ACiobemihMZWy9Kp1vIinVQ_FeJFhv92CKIV9H9f0gt6w1Fn90GmyOIyQXlDnU_41L6fIQF2Td1Ihsv"
+            />
+          </div>
+          <div class="p-8 flex flex-col flex-grow">
+            <div class="flex items-center justify-between mb-4">
+              <h3 class="text-2xl font-headline font-bold text-primary">Lentes de Contato Dental</h3>
+              <span class="material-symbols-outlined text-secondary text-3xl">auto_fix_high</span>
+            </div>
+            <p class="text-on-surface-variant mb-8 leading-relaxed flex-grow">
+              Facetas de porcelana ultra-finas que oferecem uma transformação estética enquanto preservam a estrutura natural dos seus dentes.
+            </p>
+            <a href="agendar.html" class="flex items-center text-primary font-bold hover:gap-3 transition-all gap-1">
+              Saiba Mais
+              <span class="material-symbols-outlined ml-2 text-sm">arrow_forward_ios</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 5: Endodontia -->
+        <div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_10px_40px_-10px_rgba(0,37,59,0.08)] flex flex-col h-full border border-outline-variant/10 transition-all hover:translate-y-[-4px]">
+          <div class="relative h-64 overflow-hidden">
+            <img
+              alt="Endodontia Microscópica"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPk8-JJio9LhsSDNQ-HNxgLPcNXMV_497VqcHnWXtjqB5bP16UPDw2jxJIl0did7qGlZBdMu0dFQrLsM-okXBNEcdZcWvORkRK4A81SVu0Q9fqvuVa1gYbw9HKjyQeSalTQlk2YP_C6JklyvnJRc9Ev-WqKt7xfVnsIlw-ARuz7xCGMB60mFvZnTDmakMNaDJBI90KzwRRpcKKm1LjR4gD_68BmYAOwgLMeJ8puBErWjFRIK0HfYoqHX2nCkvQ-DbkFIDzWMnR9GB2"
+            />
+          </div>
+          <div class="p-8 flex flex-col flex-grow">
+            <div class="flex items-center justify-between mb-4">
+              <h3 class="text-2xl font-headline font-bold text-primary">Endodontia Microscópica</h3>
+              <span class="material-symbols-outlined text-secondary text-3xl">biotech</span>
+            </div>
+            <p class="text-on-surface-variant mb-8 leading-relaxed flex-grow">
+              Precisão microscópica em tratamentos de canal, garantindo as maiores taxas de sucesso e preservação das suas raízes dentais biológicas.
+            </p>
+            <a href="agendar.html" class="flex items-center text-primary font-bold hover:gap-3 transition-all gap-1">
+              Saiba Mais
+              <span class="material-symbols-outlined ml-2 text-sm">arrow_forward_ios</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 6: Reabilitação Oral -->
+        <div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_10px_40px_-10px_rgba(0,37,59,0.08)] flex flex-col h-full border border-outline-variant/10 transition-all hover:translate-y-[-4px]">
+          <div class="relative h-64 overflow-hidden">
+            <img
+              alt="Reabilitação Oral"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAc2oQwlpIkI1oGJO9sHKx8VwZsHI0HxwR_o_IKvEfhRRVxlP9aFulywS9YqqM-5MQrLSoW7ItjCy2RTFPdeuZKOvc89eMuoatlunrSzIjUDDKvetzdvhl3DUoZBpvxsdqvFYUTVLxV6OARkdG3hlGNMMfeCdE-8d1PVomYp1-4Gx0V0ZEHmMZ8vvTx4oMkF7XxQC1ip89hNdROXUj_djNfYmydCATvbCDu1Q1Gmory4FskZxdj7j5qM4nutiS8jTU6QutS5qPv58BH"
+            />
+          </div>
+          <div class="p-8 flex flex-col flex-grow">
+            <div class="flex items-center justify-between mb-4">
+              <h3 class="text-2xl font-headline font-bold text-primary">Reabilitação Oral</h3>
+              <span class="material-symbols-outlined text-secondary text-3xl">architecture</span>
+            </div>
+            <p class="text-on-surface-variant mb-8 leading-relaxed flex-grow">
+              Restauração abrangente de casos complexos, integrando múltiplas disciplinas para recriar uma mordida funcional, saudável e bela.
+            </p>
+            <a href="agendar.html" class="flex items-center text-primary font-bold hover:gap-3 transition-all gap-1">
+              Saiba Mais
+              <span class="material-symbols-outlined ml-2 text-sm">arrow_forward_ios</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="mt-32 max-w-7xl mx-auto px-6">
+      <div class="bg-primary rounded-[2rem] p-12 lg:p-20 relative overflow-hidden flex flex-col lg:flex-row items-center gap-12">
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-primary-container/40 via-transparent to-transparent"></div>
+        <div class="lg:w-2/3 relative z-10">
+          <h2 class="text-4xl lg:text-5xl font-headline font-bold text-on-primary mb-6 leading-tight">
+            Pronto para sua <br/><span class="text-secondary-fixed">transformação clínica?</span>
+          </h2>
+          <p class="text-on-primary-container text-lg max-w-lg mb-10 leading-relaxed">
+            Agende uma consulta diagnóstica abrangente em nosso atelier principal. Experimente cuidado dental desenvolvido como alta arquitetura.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="agendar.html" class="bg-secondary text-on-secondary px-8 py-4 rounded-xl font-bold text-lg hover:opacity-90 transition-all shadow-lg">
+              Agendar Consulta
+            </a>
+            <a href="agendar.html" class="border border-on-primary-container/30 text-on-primary px-8 py-4 rounded-xl font-bold text-lg hover:bg-on-primary-container/10 transition-all">
+              Fale Conosco
+            </a>
+          </div>
+        </div>
+        <div class="lg:w-1/3 relative z-10">
+          <div class="bg-surface-container-lowest/10 backdrop-blur-xl p-8 rounded-2xl border border-white/10">
+            <span class="material-symbols-outlined text-secondary-fixed text-4xl mb-4 block">verified</span>
+            <h4 class="text-on-primary font-bold text-xl mb-2">Concierge Direto</h4>
+            <p class="text-on-primary-container text-sm leading-relaxed mb-4">Fale diretamente com nossos coordenadores de tratamento para disponibilidade imediata.</p>
+            <a class="text-secondary-fixed font-bold text-xl block" href="tel:+551190001234">+55 (11) 9000-1234</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Ribbon -->
+    <section class="mt-32 bg-surface-dim/30 py-16">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex flex-wrap justify-center items-center gap-12 md:gap-24 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+          <div class="flex items-center gap-2 font-headline font-bold text-primary">
+            <span class="material-symbols-outlined text-4xl">school</span>
+            <span>CFO BRASIL</span>
+          </div>
+          <div class="flex items-center gap-2 font-headline font-bold text-primary">
+            <span class="material-symbols-outlined text-4xl">workspace_premium</span>
+            <span>ISO 9001 SAÚDE</span>
+          </div>
+          <div class="flex items-center gap-2 font-headline font-bold text-primary">
+            <span class="material-symbols-outlined text-4xl">verified_user</span>
+            <span>ANVISA</span>
+          </div>
+          <div class="flex items-center gap-2 font-headline font-bold text-primary">
+            <span class="material-symbols-outlined text-4xl">architecture</span>
+            <span>DESIGN FACIAL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="w-full pt-16 pb-8 bg-slate-100 font-body text-sm antialiased border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+      <div class="col-span-1 md:col-span-1">
+        <div class="text-lg font-bold text-slate-900 mb-4 font-headline">The Clinical Atelier</div>
+        <p class="text-slate-500 leading-relaxed mb-6">Redefinindo a excelência dental através de precisão arquitetônica e cuidado personalizado.</p>
+        <div class="flex gap-4">
+          <span class="material-symbols-outlined text-slate-400 hover:text-teal-600 cursor-pointer">social_leaderboard</span>
+          <span class="material-symbols-outlined text-slate-400 hover:text-teal-600 cursor-pointer">photo_camera</span>
+          <span class="material-symbols-outlined text-slate-400 hover:text-teal-600 cursor-pointer">share</span>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-bold text-slate-900 mb-6 font-headline">Tratamentos</h4>
+        <ul class="space-y-4 text-slate-500">
+          <li class="hover:text-teal-500 transition-colors cursor-pointer">Implantodontia</li>
+          <li class="hover:text-teal-500 transition-colors cursor-pointer">Harmonização Facial</li>
+          <li class="hover:text-teal-500 transition-colors cursor-pointer">Ortodontia Digital</li>
+          <li class="hover:text-teal-500 transition-colors cursor-pointer">Reabilitação Oral</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-slate-900 mb-6 font-headline">Portal do Paciente</h4>
+        <ul class="space-y-4 text-slate-500">
+          <li class="hover:text-teal-500 transition-colors cursor-pointer"><a href="agendar.html">Agendar Consulta</a></li>
+          <li class="hover:text-teal-500 transition-colors cursor-pointer">Formulários do Paciente</li>
+          <li class="hover:text-teal-500 transition-colors cursor-pointer">Opções de Pagamento</li>
+          <li class="hover:text-teal-500 transition-colors cursor-pointer">Guias de Pós-tratamento</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-slate-900 mb-6 font-headline">Consultório</h4>
+        <address class="not-italic text-slate-500 space-y-4">
+          <p>Rua Arquitetônica, 123<br/>Bairro Design, São Paulo — SP</p>
+          <p>Seg - Sex: 09:00 - 19:00</p>
+          <p class="font-medium text-teal-600">+55 (11) 9000-1234</p>
+        </address>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-slate-500">© 2024 The Clinical Atelier. Odontologia Arquitetônica.</p>
+      <div class="flex gap-8 text-slate-500">
+        <a class="hover:text-teal-600" href="#">Política de Privacidade</a>
+        <a class="hover:text-teal-600" href="#">Termos de Serviço</a>
+        <a class="hover:text-teal-600" href="agendar.html">Portal do Paciente</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('mobile-toggle');
+    const menu = document.getElementById('mobile-menu');
+    toggle.addEventListener('click', () => menu.classList.toggle('open'));
+  </script>
+</body>
+</html>

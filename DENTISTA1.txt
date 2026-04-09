@@ -1,0 +1,164 @@
+Okay, since you haven't provided any specific context, I will create a sample project brief/PRD for a hypothetical new feature development for an existing SaaS product.
+
+This will demonstrate the structure and typical content.
+
+---
+
+## Project PRD/Brief: "In-App Team Collaboration & Live Comments"
+
+**Document Information:**
+
+*   **Project Name:** In-App Team Collaboration & Live Comments
+*   **Version:** 1.0
+*   **Date:** October 26, 2023
+*   **Author:** [Your Name/Product Manager]
+*   **Product:** [Your SaaS Product Name, e.g., "Acme Project Manager"]
+*   **Status:** Draft / For Review
+
+---
+
+### 1. Executive Summary
+
+This document outlines the scope, objectives, and requirements for developing and integrating a robust "In-App Team Collaboration" feature within [Acme Project Manager]. The goal is to empower teams to communicate directly within tasks, projects, and documents, reducing the need to switch to external communication tools (e.g., Slack, email) and consolidating discussions where the work is happening. This feature aims to improve team efficiency, decision-making traceability, and overall user engagement by fostering a more integrated and contextual communication experience.
+
+### 2. Problem Statement / Opportunity
+
+*   **Problem:** Users currently rely heavily on external tools (email, Slack, dedicated chat apps) for discussing tasks, sharing feedback, and making decisions related to work managed within [Acme Project Manager]. This leads to fragmented conversations, missed updates, difficulty tracking decisions, and a loss of context, forcing users to constantly switch applications.
+*   **Opportunity:** By providing integrated, real-time collaboration features (live comments, `@mentions`, file attachments) directly within tasks and projects, we can streamline workflows, centralize communication, improve team alignment, and increase the stickiness of [Acme Project Manager].
+
+### 3. Goals & Objectives (SMART)
+
+*   **G1: Improve Communication Efficiency:** Increase the percentage of task-related discussions happening within [Acme Project Manager] by **30%** within **3 months** post-launch.
+*   **G2: Enhance User Engagement:** Increase daily active users (DAU) by **15%** and feature adoption of collaboration tools to **40%** of active users within **6 months** post-launch.
+*   **G3: Reduce Tool Switching:** Decrease the average time spent by users in external communication tools for [Acme Project Manager]-related work by **20%** within **3 months** post-launch (measured via user surveys/feedback).
+*   **G4: Increase User Satisfaction:** Improve the Net Promoter Score (NPS) by **5 points** related to team communication and collaboration features within **6 months** post-launch.
+
+### 4. Target Audience
+
+*   **Primary:** Existing teams and users of [Acme Project Manager] who actively collaborate on projects and tasks (e.g., Marketing, Product, Engineering, Design teams).
+*   **Secondary:** New users seeking an all-in-one project management and collaboration solution.
+*   **Specific Roles:** Project Managers, Team Leads, Individual Contributors (designers, developers, content creators).
+
+### 5. Key Features & Scope
+
+#### 5.1 In-Scope for MVP (Phase 1)
+
+*   **Live Commenting:**
+    *   Ability to add comments to tasks, sub-tasks, and project-level overview pages.
+    *   Real-time display of new comments for active users on the same page.
+    *   Basic text formatting (bold, italic, links).
+    *   Timestamping for each comment.
+    *   User avatar/name next to comments.
+*   **@Mentions:**
+    *   Ability to `@mention` specific users or pre-defined teams/roles within comments.
+    *   Autocomplete suggestions for user/team names.
+    *   Linked mentions that navigate to user profiles (if applicable).
+*   **File Attachments:**
+    *   Ability to attach files (documents, images, videos) to comments (max size TBD, multiple files per comment).
+    *   Preview for common file types (images, PDFs) within the app.
+*   **Notifications:**
+    *   In-app notifications when a user is `@mentioned` or a new comment is added to a task/project they are following/assigned to.
+    *   Email notifications as a fallback/option (user preference configurable).
+    *   Notification settings for users to control what they receive.
+*   **Activity Feed / History:**
+    *   A chronological feed of all comments and activities related to a specific task or project.
+    *   Ability to view/hide activity for cleaner interface.
+
+#### 5.2 Out of Scope for MVP (Phase 1)
+
+*   Dedicated chat channels/rooms (beyond task/project comments).
+*   Rich text editor with advanced formatting (tables, code blocks, checklists within comments).
+*   Voice/video comments.
+*   Direct messaging between users.
+*   Integrations with external communication tools (Slack, MS Teams for comment syncing).
+*   Comment reactions (emojis).
+*   Editing/Deleting comments (only initially for a short grace period, then read-only).
+
+### 6. User Stories
+
+*   **As a Project Manager,** I want to **comment directly on a specific task,** so I can provide clear feedback and instructions without leaving the task.
+*   **As a Team Member,** I want to **be notified when I am @mentioned in a task comment,** so I don't miss important requests or discussions.
+*   **As a Designer,** I want to **attach a design mock-up to my comment,** so I can easily share visuals for feedback in context.
+*   **As a Stakeholder,** I want to **see a chronological activity feed for a project,** so I can quickly catch up on all discussions and progress.
+*   **As a Team Lead,** I want to **tag my entire engineering team in a comment,** so I can quickly inform everyone about an urgent issue.
+*   **As a User,** I want to **control my notification preferences,** so I only receive relevant updates.
+
+### 7. Technical Requirements & Considerations
+
+*   **Backend:**
+    *   Scalable microservice for handling real-time comment persistence and retrieval.
+    *   WebSockets for real-time comment updates and notifications.
+    *   Integration with existing notification service.
+    *   Secure file storage solution (e.g., AWS S3, Google Cloud Storage) for attachments.
+    *   Robust API for front-end interaction.
+*   **Frontend:**
+    *   Responsive UI/UX for comment sections across tasks, sub-tasks, and project views.
+    *   Rich text input field with `@mention` autocomplete.
+    *   Drag-and-drop or file picker for attachments.
+    *   Efficient rendering of comment threads to avoid performance bottlenecks.
+*   **Security & Compliance:**
+    *   Adherence to existing data privacy and security standards (GDPR, SOC 2).
+    *   Access controls to ensure users only see comments on projects/tasks they have permission for.
+    *   Protection against XSS and other common web vulnerabilities.
+*   **Performance:**
+    *   Low latency for real-time comment delivery.
+    *   Efficient database queries to retrieve comment history.
+    *   Optimized image/file uploads and previews.
+
+### 8. Dependencies & Integrations
+
+*   **Design Team:** UX wireframes, UI mockups, interaction flows.
+*   **Engineering Team:** Backend and Frontend development, QA.
+*   **Existing Infrastructure:** Leveraging current user authentication, authorization, notification systems, and potentially existing file storage solutions.
+*   **Marketing & Sales:** For launch communication, training materials, and sales enablement.
+*   **Customer Support:** For updated FAQs, troubleshooting guides, and training.
+
+### 9. Success Metrics & KPIs
+
+*   **Feature Adoption Rate:** % of active users who use commenting or `@mention` features at least once per week.
+*   **Engagement Rate:** Average number of comments per task/project.
+*   **Notification Click-Through Rate:** For in-app and email notifications.
+*   **Reduction in External Communication:** Measured via before-and-after user surveys/feedback on how often they switch to external tools.
+*   **CSAT/NPS Scores:** Specific questions related to communication and collaboration.
+*   **DAU/WAU/MAU:** Overall user activity.
+
+### 10. Risks & Assumptions
+
+*   **Risks:**
+    *   **Low Adoption:** Users may continue to prefer existing external tools.
+    *   **Performance Issues:** Real-time updates and file uploads could strain infrastructure.
+    *   **Scope Creep:** Feature requests for chat rooms, advanced formatting could delay MVP.
+    *   **Technical Complexity:** Integration with existing systems might be more challenging than anticipated.
+*   **Assumptions:**
+    *   Our target users are genuinely frustrated by current fragmented communication.
+    *   The existing infrastructure can scale to support real-time features.
+    *   Sufficient design and engineering resources are allocated for timely delivery.
+    *   Users will find the in-app experience intuitive and valuable.
+
+### 11. High-Level Timeline (Tentative)
+
+*   **Phase 1: Discovery & Design (4 weeks)**
+    *   Detailed UX research, wireframing, UI mockups.
+    *   Technical design and architecture planning.
+*   **Phase 2: Development (10-12 weeks)**
+    *   Backend development (APIs, WebSockets, storage).
+    *   Frontend development (UI implementation, real-time updates).
+*   **Phase 3: QA & Testing (3 weeks)**
+    *   Internal QA, bug fixing, performance testing.
+    *   User Acceptance Testing (UAT) with a small group of beta users.
+*   **Phase 4: Launch & Monitoring (Ongoing)**
+    *   Soft launch/Phased rollout.
+    *   Public launch, marketing & communication.
+    *   Continuous monitoring of metrics and user feedback.
+
+### 12. Future Considerations / Phase 2 (Potential Enhancements)
+
+*   Dedicated team channels for broader discussions.
+*   Advanced rich text editor for comments (code blocks, checklists).
+*   Comment reactions (emojis).
+*   Threaded comments for deeper discussions.
+*   Integrations with popular external communication tools (e.g., Slack notifications, MS Teams).
+*   Ability to mark comments as "resolved" or "actioned."
+
+---
+This PRD/brief provides a comprehensive overview of a hypothetical project. In a real scenario, the "context" would fill in all these sections with specific details from your business, user research, and technical environment.
